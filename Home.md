@@ -18,7 +18,7 @@
 
 [[1_5.JSON]]
 
-[[1_6.StreamとFlow]]
+[[1_6.EnumとStreamとFlow]]
 
 ## 問題演習
 
